@@ -1,0 +1,21 @@
+> “Bu projede modül kullanmanın avantajı neydi?”
+
+
+
+```python
+defbolme(a, b):
+try:
+        sonuc = a / b
+return sonuc
+except:
+return"Hata oluştu"
+
+print(bolme(10,2))
+print(bolme(10,0))
+
+```
+
+- Neden `try / except` kullanılmış?     ==> Hata oluştuğunda sistemin kapanmaması ve sonrasıı kontrol edebilmek için kullanılmış.
+- Program neden çökmüyor?               ==> Hata oluştuğunda sistem kendini kapatmıyor, except döndürülüyor ve çalışmaya devam ediyor.
+- İkinci işlemde ne oluyor?             ==> 10 / 0 işlemi yapılamadığı için Python hata fırlatır. Except mekanizması sayesinde program
+çökmek yerine "Hata oluştu" mesajı verir. Ve ekranda belirlediğimiz güvenli bir uyarı olur.
